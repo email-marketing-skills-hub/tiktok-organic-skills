@@ -1,0 +1,3 @@
+interface:
+  display_name: "Organic creative experiments"
+  default_prompt: "Use $tiktok-organic-creative-experiments on my original brief or permitted aggregate TikTok organic data. Return a draft or evidence-based recommendation without changing my account."

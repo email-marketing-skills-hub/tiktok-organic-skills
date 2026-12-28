@@ -1,0 +1,3 @@
+interface:
+  display_name: "Trend and cultural-fit review"
+  default_prompt: "Use $tiktok-organic-trend-fit on my original brief or permitted aggregate TikTok organic data. Return a draft or evidence-based recommendation without changing my account."

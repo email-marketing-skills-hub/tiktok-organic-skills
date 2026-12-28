@@ -1,0 +1,3 @@
+interface:
+  display_name: "Hooks and organic video scripts"
+  default_prompt: "Use $tiktok-organic-hooks-script on my original brief or permitted aggregate TikTok organic data. Return a draft or evidence-based recommendation without changing my account."

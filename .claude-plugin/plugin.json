@@ -1,0 +1,32 @@
+{
+  "name": "tiktok-organic-skills",
+  "displayName": "TikTok Organic Skills - Automations.app",
+  "version": "1.0.0",
+  "description": "Plan TikTok organic content, hooks, scripts, search discovery, retention, audience growth, community insights and creative experiments. Includes 16 draft-only and read-only agent skills by Automations.app.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "supportUrl": "https://automations.app/",
+  "repository": "https://github.com/email-marketing-skills-hub/tiktok-organic-skills",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "TikTok Organic",
+    "TikTok organic growth",
+    "TikTok content strategy",
+    "TikTok SEO",
+    "Creator Search Insights",
+    "organic video",
+    "short-form video",
+    "video retention",
+    "content calendar",
+    "audience growth",
+    "creator analytics",
+    "TikTok captions",
+    "organic experiments",
+    "content pillars",
+    "Automations.app"
+  ]
+}

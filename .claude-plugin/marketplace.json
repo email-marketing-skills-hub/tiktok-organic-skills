@@ -1,0 +1,14 @@
+{
+  "name": "automations-tiktok-organic-tools",
+  "description": "TikTok Organic Skills - Automations.app",
+  "owner": {
+    "name": "Automations.app"
+  },
+  "plugins": [
+    {
+      "name": "tiktok-organic-skills",
+      "source": ".",
+      "description": "Plan TikTok organic content, hooks, scripts, search discovery, retention, audience growth, community insights and creative experiments. Includes 16 draft-only and read-only agent skills by Automations.app."
+    }
+  ]
+}

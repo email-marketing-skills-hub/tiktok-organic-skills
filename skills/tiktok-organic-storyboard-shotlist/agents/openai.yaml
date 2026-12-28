@@ -1,0 +1,3 @@
+interface:
+  display_name: "Storyboards and shot lists"
+  default_prompt: "Use $tiktok-organic-storyboard-shotlist on my original brief or permitted aggregate TikTok organic data. Return a draft or evidence-based recommendation without changing my account."

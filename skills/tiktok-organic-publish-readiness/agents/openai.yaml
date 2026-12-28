@@ -1,0 +1,3 @@
+interface:
+  display_name: "Organic post readiness and weekly review"
+  default_prompt: "Use $tiktok-organic-publish-readiness on my original brief or permitted aggregate TikTok organic data. Return a draft or evidence-based recommendation without changing my account."
